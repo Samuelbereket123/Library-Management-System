@@ -28,4 +28,25 @@ public class InputHelper {
     public void close() {
         scanner.close();
     }
+    
+    public String getNonEmptyString(String prompt) {
+        while (true) {
+            System.out.print(prompt);
+            String input = scanner.nextLine().trim();
+            if (!input.isEmpty()) {
+                return input;
+            }
+            System.out.println("Error: Input cannot be empty. Please try again.");
+        }
+    }
+    
+    public int getPositiveInt(String prompt) {
+        while (true) {
+            int value = getInt(prompt);
+            if (value > 0) {
+                return value;
+            }
+            System.out.println("Error: Please enter a positive number.");
+        }
+    }
 }
