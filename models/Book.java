@@ -1,5 +1,8 @@
 package models;
 
+
+// int, title, string aruther boolean
+
 public class Book {
     private int id;
     private String title;
